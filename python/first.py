@@ -1,2 +1,0 @@
-# hsh
-print("hello world")
